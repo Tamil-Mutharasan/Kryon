@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="100%" height="96" role="img" aria-label="KRYON Footer Banner">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7f1d1d" />
+      <stop offset="50%" stop-color="#2a0a0d" />
+      <stop offset="100%" stop-color="#090b10" />
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect width="1200" height="96" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fclip)">
+    <rect width="1200" height="96" fill="url(#fbg)" />
+    <path d="M 0 38 Q 150 18 300 38 T 600 38 T 900 38 T 1200 38 T 1500 38 T 1800 38 L 1800 96 L 0 96 Z" fill="#dc2626" fill-opacity="0.22">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="10s" repeatCount="indefinite" />
+    </path>
+    <text x="600" y="56" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="3">KRYON V1  •  ROBYN  ·  AES-256-GCM REDB  ·  NATIVE RUST ML</text>
+    <rect x="0.5" y="0.5" width="1199" height="95" rx="12" fill="none" stroke="#ef4444" stroke-opacity="0.25" />
+  </g>
+</svg>

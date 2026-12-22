@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220" role="img" aria-label="KRYON Header Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b10" />
+      <stop offset="55%" stop-color="#2a0a0d" />
+      <stop offset="100%" stop-color="#7f1d1d" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="220" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="220" fill="url(#bg)" />
+    <rect width="1200" height="220" fill="url(#grid)" />
+    <ellipse cx="600" cy="95" rx="460" ry="120" fill="url(#glow)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="4s" repeatCount="indefinite" />
+    </ellipse>
+
+    
+    <rect x="-300" y="0" width="300" height="3" fill="#ef4444" opacity="0.9">
+      <animate attributeName="x" values="-300;1200" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <path d="M 0 170 Q 150 140 300 170 T 600 170 T 900 170 T 1200 170 T 1500 170 T 1800 170 L 1800 220 L 0 220 Z" fill="#dc2626" fill-opacity="0.22">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="8s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0 182 Q 150 205 300 182 T 600 182 T 900 182 T 1200 182 T 1500 182 T 1800 182 L 1800 220 L 0 220 Z" fill="#ef4444" fill-opacity="0.16">
+      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="12s" repeatCount="indefinite" />
+    </path>
+
+    
+    <g transform="translate(28, 24)">
+      <rect width="186" height="24" rx="12" fill="#090b10" fill-opacity="0.65" stroke="#ef4444" stroke-opacity="0.4" />
+      <circle cx="16" cy="12" r="4" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+      </circle>
+      <text x="28" y="16" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">RUST-NATIVE · V1</text>
+    </g>
+
+    
+    <text x="600" y="106" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="68" font-weight="800" letter-spacing="14">KRYON</text>
+    <text x="600" y="142" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="2.4">PC HARDWARE &amp; SILICON PROCUREMENT COMMAND SYSTEM</text>
+
+    
+    <rect x="0.5" y="0.5" width="1199" height="219" rx="14" fill="none" stroke="#ef4444" stroke-opacity="0.28" />
+  </g>
+</svg>

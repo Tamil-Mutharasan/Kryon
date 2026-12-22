@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d12,45:7f1d1d,100:dc2626&height=200&section=header&text=KRYON&fontSize=76&fontColor=f8fafc&fontAlignY=38&desc=PC%20Hardware%20%26%20Silicon%20Procurement%20Command%20System&descSize=17&descAlignY=62&animation=fadeIn" alt="KRYON Header Banner" />
+<img width="100%" src="public/header-banner.svg" alt="KRYON Header Banner" />
 
 <br />
 
@@ -271,5 +271,5 @@ All serialized `msgspec` records across all `redb` tables in `backend/data/kryon
 <br />
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,55:7f1d1d,100:0b0d12&height=110&section=footer" alt="KRYON Footer Wave" />
+  <img width="100%" src="public/footer-banner.svg" alt="KRYON Footer Wave" />
 </div>

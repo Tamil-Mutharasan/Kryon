@@ -1,6 +1,6 @@
 # 03 — Swapping Models
 
-KRYON runs with **zero Python ML dependencies**. `backend\.venv` only installs `robyn==0.88.0`, `msgspec==0.23.0`, `redb==0.6.0`, and `cryptography==51.0.1`. There is no `scikit-learn`, `joblib`, `scipy`, `pandas`, `m2cgen`, or `numpy` in the runtime environment.
+KRYON runs with **zero Python ML dependencies**. `backend\.venv` only installs `robyn==0.88.0`, `msgspec==0.23.0`, `redb==0.6.0`, and `cryptography==51.0.1`. There is no `scikit-learn`, `joblib`, `scipy`, `pandas`, or `numpy` in the runtime environment.
 
 You can retrain and recompile the three Rust model binaries in a separate training environment, then drop them into `kryon_rust_models/` and restart the backend—no application code changes required as long as the ABI and feature contracts stay the same.
 

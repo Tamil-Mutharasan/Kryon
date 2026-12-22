@@ -43,7 +43,7 @@ Frontend (`package.json`):
 - **Robyn + sync `def` handlers:** Handles HTTP and WebSockets in one process with low overhead. No separate Celery, Redis, or Gunicorn layer.
 - **`msgspec`:** Faster JSON serialization than stdlib `json` with strict struct definitions in `backend/models.py`.
 - **`redb`:** Embedded transactional key-value store in a single file (`backend/data/kryon.redb`). Survives restarts without installing Postgres or running a DB daemon.
-- **No Python ML libraries:** Moving inference into 3 compiled Rust DLLs removed `scikit-learn`, `joblib`, `numpy`, `scipy`, `pandas`, and `m2cgen` from `backend\.venv`. Cold boot is faster, memory footprint is smaller, and single-row latency dropped from ~13.5 ms to under 1 µs inside the DLL.
+- **No Python ML libraries:** Moving inference into 3 compiled Rust DLLs removed `scikit-learn`, `joblib`, `numpy`, `scipy`, and `pandas` from `backend\.venv`. Cold boot is faster, memory footprint is smaller, and single-row latency dropped from ~13.5 ms to under 1 µs inside the DLL.
 - **Live-only frontend:** All `MOCK` fallback paths were removed from `kryonApi.ts`. Backend REST and WebSocket URLs are resolved dynamically from `window.location.hostname` (port `8080`, matching `http`/`https` and `ws`/`wss`, or overridden via `VITE_API_BASE_URL`) so LAN phones and tablets connect without editing config. If the backend stops, the UI surfaces an explicit offline banner and **Retry Sync** button rather than showing stale fake records. Only UI preferences (`kryon_theme`, `kryon_filter_mode`, `kryon_sound`, `kryon_volume`, `kryon_row_density`) and the active session token live in `localStorage`.
 
 ## Real-Time Sync and `StrictMode` WebSocket Cleanup

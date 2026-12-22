@@ -35,6 +35,7 @@
 
 <!-- Quick Navigation -->
 <p>
+  <a href="#-live-walkthrough"><strong>Demo</strong></a> •
   <a href="#-at-a-glance"><strong>At a Glance</strong></a> •
   <a href="#-system-architecture"><strong>Architecture</strong></a> •
   <a href="#-native-rust-ml-engine"><strong>Rust ML Engine</strong></a> •
@@ -48,6 +49,16 @@
 ---
 
 **KRYON** is a full-stack autonomous command console built for **Procurement Operators (`L2-OPERATOR`)** and **Supply Chain Directors (`L4-COMMAND`)** to run purchase order (PO) sizing, delivery delay triage, disruption simulations, and **`$250,000` L4 CapEx approval gating** across PC hardware and silicon SKUs.
+
+## 🎬 Live Walkthrough
+
+<div align="center">
+  <img src="public/kryon-demo.gif" alt="KRYON End-to-End Walkthrough — Login, Overview, Ledger, What-If ML Simulator, L4 CapEx Gate, Logistics, Suppliers, and Settings" width="100%" />
+  <br />
+  <sub><em>1920 × 1080 real capture · Login → Overview &amp; Telemetry → Ledger &amp; PO State Machine → What-If ML Simulator → $250K L4 Gate → Logistics → Suppliers → Settings (rust-native-v2)</em></sub>
+</div>
+
+---
 
 ## ⚡ At a Glance
 

@@ -1,0 +1,5 @@
+# Minimal runtime dependencies (inference runs on compiled native Rust DLLs via stdlib ctypes)
+robyn==0.88.0
+msgspec==0.23.0
+redb==0.6.0
+cryptography==51.0.1

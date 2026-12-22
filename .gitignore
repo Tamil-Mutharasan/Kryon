@@ -1,0 +1,21 @@
+# Virtual environments (keep Windows and Linux venvs separate)
+.venv/
+.venv-linux/
+backend/.venv/
+
+# Python bytecode & caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Runtime embedded redb database files & encryption keys
+backend/data/*.redb
+backend/data/*.redb-*
+.kryon.key
+backend/.kryon.key
+*.key
+
+# Node & Vite build artifacts
+node_modules/
+dist/

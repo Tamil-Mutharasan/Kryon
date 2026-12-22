@@ -1,0 +1,302 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #08080A;
+  --bg-surface: #111114;
+  --bg-elevated: #18181D;
+  --hairline: rgba(255, 255, 255, 0.08);
+  --hairline-strong: rgba(255, 255, 255, 0.16);
+  --ink-primary: #F2EFE9;
+  --ink-secondary: #A1A1AA;
+  --ink-muted: #9295A3;
+  --crimson-velvet: #5E060A;
+  --crimson-primary: #B81118;
+  --crimson-signal: #DC1E26;
+  --accent-emerald: #1F9D70;
+  --accent-ochre: #D48A27;
+  --accent-cobalt: #3B71C4;
+  --accent-graphite: #717684;
+  --shadow-panel: 0 28px 80px rgba(0, 0, 0, 0.78);
+  --grain-opacity: 0.04;
+}
+
+[data-theme="light"] {
+  --bg-canvas: #EFECE4;
+  --bg-surface: #F8F6F0;
+  --bg-elevated: #FFFFFF;
+  --hairline: rgba(12, 12, 14, 0.12);
+  --hairline-strong: rgba(12, 12, 14, 0.24);
+  --ink-primary: #0D0D0F;
+  --ink-secondary: #4B4B53;
+  --ink-muted: #555660;
+  --crimson-velvet: #5E060A;
+  --crimson-primary: #B81118;
+  --crimson-signal: #DC1E26;
+  --accent-emerald: #167A56;
+  --accent-ochre: #B57016;
+  --accent-cobalt: #2B59A1;
+  --accent-graphite: #5B606E;
+  --shadow-panel: 0 24px 64px rgba(12, 12, 14, 0.18);
+  --grain-opacity: 0.055;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 2px solid var(--crimson-signal);
+  outline-offset: 2px;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.kryon-paper-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 95;
+  opacity: var(--grain-opacity);
+  background-repeat: repeat;
+  background-size: 128px 128px;
+  transform: translate3d(0, 0, 0);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--hairline-strong);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--crimson-primary);
+}
+
+@keyframes starPulse {
+  0%,
+  100% {
+    transform: scale3d(1, 1, 1) rotate(0deg);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale3d(1.15, 1.15, 1) rotate(45deg);
+    opacity: 1;
+  }
+}
+.animate-star-pulse {
+  animation: starPulse 6.5s ease-in-out infinite;
+}
+
+@keyframes tickerScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.animate-ticker {
+  animation: tickerScroll 38s linear infinite;
+}
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+.kryon-page-enter {
+  animation: pageEnter 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes kryonStagger {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+.kryon-stagger-1 {
+  animation: kryonStagger 340ms cubic-bezier(0.16, 1, 0.3, 1) 40ms both;
+}
+.kryon-stagger-2 {
+  animation: kryonStagger 360ms cubic-bezier(0.16, 1, 0.3, 1) 110ms both;
+}
+.kryon-stagger-3 {
+  animation: kryonStagger 380ms cubic-bezier(0.16, 1, 0.3, 1) 180ms both;
+}
+.kryon-stagger-4 {
+  animation: kryonStagger 400ms cubic-bezier(0.16, 1, 0.3, 1) 250ms both;
+}
+
+@keyframes drawerIn {
+  from {
+    opacity: 0;
+    transform: translate3d(26px, 22px, 0) scale3d(0.96, 0.96, 1);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+  }
+}
+@keyframes drawerOut {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(22px, 18px, 0) scale3d(0.96, 0.96, 1);
+  }
+}
+.kryon-drawer-in {
+  animation: drawerIn 300ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  transform-origin: bottom right;
+}
+.kryon-drawer-out {
+  animation: drawerOut 210ms cubic-bezier(0.4, 0, 1, 1) both;
+  transform-origin: bottom right;
+}
+
+@keyframes burnDraw {
+  from {
+    stroke-dashoffset: 380;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.kryon-burn-draw {
+  stroke-dasharray: 380;
+  animation: burnDraw 620ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes crestHexTrace {
+  from {
+    stroke-dashoffset: 260;
+    opacity: 0.2;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+.kryon-crest-trace {
+  stroke-dasharray: 260;
+  animation: crestHexTrace 950ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes shutterFlash {
+  0% {
+    opacity: 0.38;
+    transform: scaleY(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scaleY(0);
+  }
+}
+.kryon-shutter {
+  animation: shutterFlash 280ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transform-origin: top;
+}
+
+@keyframes toastShrink {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+.kryon-toast-bar {
+  animation: toastShrink 3.3s linear forwards;
+  transform-origin: left;
+}
+
+@keyframes autoProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.kryon-auto-bar {
+  animation: autoProgress 6.5s linear infinite;
+  transform-origin: left;
+}
+
+@keyframes laserSweep {
+  from {
+    transform: scaleX(0);
+    opacity: 0.5;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+.kryon-laser-sweep {
+  animation: laserSweep 320ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  transform-origin: center;
+}
+
+@keyframes ringCw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes ringCcw {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+.kryon-ring-cw {
+  animation: ringCw 14s linear infinite;
+}
+.kryon-ring-ccw {
+  animation: ringCcw 19s linear infinite;
+}

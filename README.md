@@ -53,11 +53,9 @@
 ## 🎬 Live Walkthrough
 
 <div align="center">
-
-[Watch Full 1080p 60fps A–Z Walkthrough](recordings/kryon-a-z-walkthrough/kryon_az_walkthrough_1080p60.mp4)
-
-<sub><em>1920 × 1080 · 60 fps CFR · H.264 + 48 kHz Stereo Audio · 03:08 · Login → Overview → Ledger &amp; What-If ML Simulator → $250K L4 CapEx Gate → Logistics → Suppliers → Settings → L2 RBAC 403 Proof</em></sub>
-
+  <img src="public/kryon-demo.gif" alt="KRYON End-to-End Walkthrough — Login, Overview, Ledger, What-If ML Simulator, L4 CapEx Gate, Logistics, Suppliers, and Settings" width="100%" />
+  <br />
+  <sub><em>1920 × 1080 real capture · Login → Overview &amp; Telemetry → Ledger &amp; PO State Machine → What-If ML Simulator → $250K L4 Gate → Logistics → Suppliers → Settings (rust-native-v2)</em></sub>
 </div>
 
 ---

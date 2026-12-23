@@ -56,5 +56,5 @@ Standalone, stand-up-ready Kanban board aligned with shipped repository features
 | `MVP-SIM-01` | Read-only What-If Disruption Simulator (`POST /api/v1/engine/simulate`) inside `LedgerInspector.tsx` (`~158.9–226.0 µs`, zero DB mutation) | MVP | Live smoke verified (`seq` unchanged) |
 | `MVP-OPS-01` | PO state machine (`DRAFT→ISSUED→IN_TRANSIT→GRN_RECEIVED→MATCHED_3WAY`), atomic `GRN_RECEIVED` stock increment, dual-source split-PO, BOM blast-radius, undo, audit log, CSV/JSON exports | MVP | `tests/e2e_test.py` |
 | `MVP-LAN-01` | Same-Wi-Fi LAN hosting (`0.0.0.0`, dynamic host resolution in `src/services/kryonApi.ts`) + responsive mobile/tablet/desktop alignment | MVP | `localhost` & LAN HTTP/WS verified |
-| `MVP-DEMO-01` | Full `1920 × 1080` `60 fps` A–Z walkthrough video with audio (`recordings/kryon-a-z-walkthrough/kryon_az_walkthrough_1080p60.mp4`, `92.98 MiB`) linked in `README.md` | G3 | Verified `ffprobe` + uncropped frames + audio |
+| `MVP-DEMO-01` | Full `1920 × 1080` looping walkthrough GIF (`public/kryon-demo.gif`, `8.91 MB`) embedded in `README.md` | G3 | Verified uncropped frames + specs |
 

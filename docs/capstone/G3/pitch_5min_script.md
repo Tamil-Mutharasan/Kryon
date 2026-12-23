@@ -49,5 +49,5 @@
 - [ ] Both servers running (`python runner.py --all`) → Frontend `:5173`, Backend `:8080` (`engine=rust-native-v2`).
 - [ ] `GET http://localhost:8080/api/v1/engine/health` returns `fallback_active: false`.
 - [ ] Know demo creds: `operator@kryon.sys` / `Kryon#2026` (`L4-COMMAND`) and `buyer@kryon.sys` / `KryonBuy#2026` (`L2-OPERATOR`).
-- [ ] Keep `public/kryon-demo.gif` handy as a fallback if live demo Wi-Fi hiccups.
+- [ ] Keep `recordings/kryon-a-z-walkthrough/kryon_az_walkthrough_1080p60.mp4` handy as a fallback if live demo Wi-Fi hiccups.
 
